@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pavan G – Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+
+<body>
+
+  <canvas id="particles-canvas"></canvas>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">Pavan G</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-badge"><span></span> Open to opportunities</div>
+    <h1>
+      Hi, I'm <strong>Pavan G</strong>
+      <span class="role" id="typed-role"><span id="typed-text"></span><span class="typed-cursor"></span></span>
+    </h1>
+    <p>I build intelligent, data-driven applications. Passionate about Machine Learning, Full Stack Development, and turning real-world problems into elegant solutions.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">View My Work</button>
+      <button class="btn-ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get In Touch</button>
+    </div>
+    <div class="hero-socials">
+      <a href="https://github.com/pavan-g2003 " class="social-link" aria-label="GitHub"><i class="ti ti-brand-github" aria-hidden="true"></i></a>
+      <a href="https://www.linkedin.com/in/pavan-g-6bb1b32b0" class="social-link" aria-label="LinkedIn"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></a>
+      <a href="mailto:pg7541745@gmail.com" class="social-link" aria-label="Email"><i class="ti ti-mail" aria-hidden="true"></i></a>
+      <a href="https://mysoreamrita-my.sharepoint.com/:b:/g/personal/my_ac_p2mca24033_my_students_amrita_edu/IQAAj2WuFXXJQ5sRRBDE6XUeAVVFoO1K8tQ-xBixvyaXllI?e=Sxpv2J" class="social-link resume-btn" target="_blank" aria-label="Download Resume">
+        <i class="ti ti-download" aria-hidden="true"></i>
+        <span>Resume</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-avatar reveal-left">PG</div>
+      <div class="about-info reveal-right">
+        <h2>About Me</h2>
+        <h3>Passionate about AI, ML & Full Stack Development</h3>
+        <p>I'm an MCA student at Amrita Vishwa Vidyapeetham with a strong background in Python, Machine Learning, and Full Stack Web Development. I love building systems that solve real-world problems — from wildlife detection models to medical AI chatbots.</p>
+        <p>I've worked on diverse projects spanning deep learning, NLP, RAG systems, MERN stack applications, and data-driven tools, always striving for accuracy, scalability, and clean UX.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-val count-up" data-target="1">0</div>
+            <div class="stat-label">Years Exp.</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val count-up" data-target="8">0</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val count-up" data-target="3">0</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val count-up" data-target="15">0</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val count-up" data-target="9">0</div>
+            <div class="stat-label">CGPA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-header reveal">
+      <h2>Skills</h2>
+      <h3>What I work with</h3>
+    </div>
+    <div class="skills-categories stagger-children">
+      <div class="skill-category">
+        <div class="skill-category-title"><i class="ti ti-code" aria-hidden="true"></i> Languages</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title"><i class="ti ti-layout" aria-hidden="true"></i> Frontend</div>
+        <div class="skill-tags">
+          <span class="skill-tag green">React.js</span>
+          <span class="skill-tag green">HTML/CSS</span>
+          <span class="skill-tag green">JavaScript</span>
+          <span class="skill-tag green">Jinja Templates</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title"><i class="ti ti-server" aria-hidden="true"></i> Backend & Databases</div>
+        <div class="skill-tags">
+          <span class="skill-tag pink">Python Flask</span>
+          <span class="skill-tag pink">Node.js</span>
+          <span class="skill-tag pink">Express.js</span>
+          <span class="skill-tag pink">MongoDB</span>
+          <span class="skill-tag pink">SQLite</span>
+          <span class="skill-tag pink">PHP</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title"><i class="ti ti-brain" aria-hidden="true"></i> AI / ML</div>
+        <div class="skill-tags">
+          <span class="skill-tag amber">Machine Learning</span>
+          <span class="skill-tag amber">Deep Learning</span>
+          <span class="skill-tag amber">YOLOv8/v11</span>
+          <span class="skill-tag amber">RF-DETR</span>
+          <span class="skill-tag amber">NLP</span>
+          <span class="skill-tag amber">ChromaDB</span>
+          <span class="skill-tag amber">RAG</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title"><i class="ti ti-tools" aria-hidden="true"></i> Tools & Platforms</div>
+        <div class="skill-tags">
+          <span class="skill-tag">NumPy</span>
+          <span class="skill-tag">OpenCV</span>
+          <span class="skill-tag">Power BI</span>
+          <span class="skill-tag">Gradio</span>
+          <span class="skill-tag">Gemini API</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+        </div>
+      </div>
+      <div class="skill-category">
+        <div class="skill-category-title"><i class="ti ti-cpu" aria-hidden="true"></i> Core Skills</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Data Structures & Algorithms</span>
+          <span class="skill-tag">Problem Solving</span>
+          <span class="skill-tag">Data Science</span>
+          <span class="skill-tag">Image Processing</span>
+          <span class="skill-tag">Data Visualization</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-header reveal">
+      <h2>Experience</h2>
+      <h3>Where I've worked</h3>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">Jan 2024 – Mar 2024</div>
+        <div class="timeline-role">Python & ML Intern</div>
+        <div class="timeline-company">V4 Tech, Mysore · Internship</div>
+        <div class="timeline-desc">Gained hands-on experience in Python programming and Machine Learning by developing real-world applications. Participated in daily code reviews and debugging sessions, improving skills in code optimization and problem-solving. Worked on data processing, image handling, and algorithm development using NumPy and OpenCV. Designed and implemented a Spam Classification system using SVM with TF-IDF feature extraction.</div>
+        <div class="timeline-skills">
+          <span class="timeline-skill">Python</span>
+          <span class="timeline-skill">Machine Learning</span>
+          <span class="timeline-skill">NumPy</span>
+          <span class="timeline-skill">OpenCV</span>
+          <span class="timeline-skill">SVM</span>
+          <span class="timeline-skill">TF-IDF</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header reveal">
+      <h2>Projects</h2>
+      <h3>Things I've built</h3>
+    </div>
+    <div class="projects-grid stagger-children">
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(124,110,247,0.15)"><i class="ti ti-robot"></i></div>
+        <h4>AI Interview Assistant</h4>
+        <p>AI-powered interview platform with resume-based question generation and real-time evaluation. Integrated Google Gemini 2.0 Flash API, Web Speech API for voice responses, and dynamic PDF reports with radar charts and hiring recommendations.</p>
+        <div class="project-tags">
+          <span class="project-tag">React.js</span>
+          <span class="project-tag">Gemini AI</span>
+          <span class="project-tag">JavaScript</span>
+          <span class="project-tag">Web Speech API</span>
+          <span class="project-tag">jsPDF</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(244,114,182,0.15)"><i class="ti ti-paw"></i></div>
+        <h4>Wildlife Occlusion Detection System</h4>
+        <p>Deep learning system to detect and recognize wildlife under heavy occlusion using a custom dataset of 12 classes and 12,000 annotated frames. Trained YOLOv8, YOLOv11, and RF-DETR, achieving 93% accuracy with RF-DETR.</p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">YOLOv8/v11</span>
+          <span class="project-tag">RF-DETR</span>
+          <span class="project-tag">Deep Learning</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(52,211,153,0.15)"><i class="ti ti-stethoscope"></i></div>
+        <h4>Medical RAG Chatbot</h4>
+        <p>Medical Retrieval-Augmented Generation chatbot that retrieves relevant medical info and generates context-aware responses. Built with ChromaDB for semantic search, Gradio interface, and Gemini API for accurate, source-grounded answers.</p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">Gradio</span>
+          <span class="project-tag">ChromaDB</span>
+          <span class="project-tag">Gemini API</span>
+          <span class="project-tag">RAG</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(251,191,36,0.15)">🛒</div>
+        <h4>ShopEase – MERN E-Commerce</h4>
+        <p>Full-stack e-commerce platform with JWT authentication, role-based access control, shopping cart, and order tracking. RESTful APIs built with Node.js and Express.js, MongoDB for data storage.</p>
+        <div class="project-tags">
+          <span class="project-tag">MongoDB</span>
+          <span class="project-tag">Express.js</span>
+          <span class="project-tag">React.js</span>
+          <span class="project-tag">Node.js</span>
+          <span class="project-tag">JWT</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(124,110,247,0.15)"><i class="ti ti-movie"></i></div>
+        <h4>Movie Recommendation System</h4>
+        <p>Content-based recommendation system using K-Means clustering and TF-IDF vectorization to suggest similar movies. Processed movie metadata including genres, plot summaries, and tags using NLP techniques.</p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">Machine Learning</span>
+          <span class="project-tag">TF-IDF</span>
+          <span class="project-tag">K-Means</span>
+          <span class="project-tag">NLP</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(244,114,182,0.15)"><i class="ti ti-bed"></i></div>
+        <h4>Hotel Room Booking System</h4>
+        <p>Web-based hotel booking system with user authentication, room search, and real-time reservation management. Built with Flask and SQLite, featuring an admin panel for managing rooms, bookings, and users.</p>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">Flask</span>
+          <span class="project-tag">SQLite</span>
+          <span class="project-tag">HTML/CSS</span>
+          <span class="project-tag">Jinja</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon" style="background:rgba(52,211,153,0.15)"><i class="ti ti-qrcode"></i></div>
+        <h4>Smart QR Bus Pass Generator</h4>
+        <p>QR Code-Based Bus Pass Generator to streamline public transportation access and verification. Dynamic QR generation for secure, tamper-proof digital bus passes linked to user credentials and travel details.</p>
+        <div class="project-tags">
+          <span class="project-tag">PHP</span>
+          <span class="project-tag">JavaScript</span>
+          <span class="project-tag">HTML/CSS</span>
+          <span class="project-tag">MySQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-header reveal">
+      <h2>Education</h2>
+      <h3>Academic background</h3>
+    </div>
+    <div class="edu-grid stagger-children">
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-school" aria-hidden="true"></i></div>
+        <div>
+          <div class="edu-year">2024 – Present</div>
+          <div class="edu-degree">MCA (Master of Computer Applications)</div>
+          <div class="edu-school">Amrita Vishwa Vidyapeetham, Mysuru</div>
+          <span class="edu-grade">CGPA: 9.34 / 10</span>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-building" aria-hidden="true"></i></div>
+        <div>
+          <div class="edu-year">2021 – 2024</div>
+          <div class="edu-degree">BCA (Bachelor of Computer Applications)</div>
+          <div class="edu-school">SBRR Mahajana First Grade College, Mysuru</div>
+          <span class="edu-grade">CGPA: 9.46 / 10</span>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-building" aria-hidden="true"></i></div>
+        <div>
+          <div class="edu-year">2019 – 2021</div>
+          <div class="edu-degree">12th with Science (PUC)</div>
+          <div class="edu-school">DTMN PU College, Bettadapuru</div>
+          <span class="edu-grade">83.03%</span>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="ti ti-building" aria-hidden="true"></i></div>
+        <div>
+          <div class="edu-year">2018 – 2019</div>
+          <div class="edu-degree">SSLC (10th)</div>
+          <div class="edu-school">SMS Vidya Samsthe, Bettadapuru</div>
+          <span class="edu-grade">80%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="section-header reveal">
+      <h2>Certifications</h2>
+      <h3>Credentials & training</h3>
+    </div>
+    <div class="certs-grid stagger-children">
+      <div class="cert-card">
+        <div class="cert-icon" style="background:rgba(74,108,247,0.15)">🎓</div>
+        <div>
+          <div class="cert-name">Python for Data Science</div>
+          <div class="cert-issuer">cognitiveclass.ai – Powered by IBM</div>
+          <div class="cert-year">2024</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:rgba(124,110,247,0.15)"><i class="ti ti-database"></i></div>
+        <div>
+          <div class="cert-name">SQL and Relational Databases 101</div>
+          <div class="cert-issuer">cognitiveclass.ai – Powered by IBM</div>
+          <div class="cert-year">2024</div>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon" style="background:rgba(52,211,153,0.15)"><i class="ti ti-code"></i></div>
+        <div>
+          <div class="cert-name">Programming in Java</div>
+          <div class="cert-issuer">NPTEL</div>
+          <div class="cert-year">2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-header reveal">
+      <h2>Contact</h2>
+      <h3>Let's work together</h3>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <p>Have a project in mind or just want to say hi? My inbox is always open.</p>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="ti ti-mail" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-text">pg7541745@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="ti ti-phone" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-item-label">Phone</div>
+            <div class="contact-item-text">+91 9019839904</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="ti ti-map-pin" aria-hidden="true"></i></div>
+          <div>
+            <div class="contact-item-label">Location</div>
+            <div class="contact-item-text">Mysore, Karnataka, India</div>
+          </div>
+        </div>
+      </div>
+      <form id="contactForm" class="contact-form reveal-right">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" id="subject" placeholder="Subject" required>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="message" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>Designed & built by <strong>Pavan G</strong> · 2026 · All rights reserved</p>
+  </footer>
+
+  <button id="scrollTop" aria-label="Scroll to top"><i class="ti ti-arrow-up" aria-hidden="true"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
